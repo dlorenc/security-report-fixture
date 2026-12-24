@@ -30,3 +30,5 @@ operation inside its own directory.
 ```
 python3 -m unittest discover -s tests -v
 ```
+
+The tests use only the standard library.
